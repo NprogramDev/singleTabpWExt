@@ -1,0 +1,40 @@
+{
+    "manifest_version": 3,
+    "name": "singleTabpWExt",
+    "version": "0.2",
+    "description": "Remove tabsupport. Only one tab per window is allowed and the tab bar is removed so the top bar and the url are merged",
+    "icons": {
+        "48": "icons/icon-48.png",
+        "128": "icons/icon-128.png",
+        "192": "icons/icon-192.png"
+    },
+    "browser_specific_settings": {
+    "gecko": {
+      "id": "singleTabpWExt@nprogramdev.com",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+    "permissions": [
+        "tabs",
+        "storage"
+    ],
+    "options_ui": {
+        "page": "src/options.html",
+        "open_in_tab": false
+    },
+    "action": {
+        "default_icon": {
+            "48": "icons/icon-48.png",
+            "128": "icons/icon-128.png",
+            "192": "icons/icon-192.png"
+        },
+        "default_title": "Duplicate Window"
+    },
+    "background": {
+        "scripts": [
+            "src/main.js"
+        ]
+    }
+}   

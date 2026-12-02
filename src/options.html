@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    
+    <label id="defaultUrl">The Default URL that is opened (leave empty for default)</label>
+    <input id="defaulturl" type="text" placeholder="Default URL to open with">
+    <label ref="dontCopy">Do not use a url to create the window</label><input id="dontCopy" type="checkbox">
+    <label ref="windowOpen">Open no window if not copy</label><input id="windowOpen" type="checkbox">
+    <label ref="baseUrl">Go to base url on duplicate</label><input id="baseUrl" type="checkbox">
+    <button id="changeHotkeys">Change Hotkeys</button>
+    <div id="saveLabel" style="background-color: greenyellow;"></div>
+    <script src="options.js"></script>
+</body>
+</html>
